@@ -1,0 +1,41 @@
+name: Reportar bug
+description: Algo não funciona como deveria
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar. **Não cole senhas, tokens nem dados de clientes.** Falhas de segurança vão pela aba Security, não por issue.
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: Descreva o problema e o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Acesse ...
+        2. Clique em ...
+        3. Veja o erro
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options:
+        - Produção
+        - Homologação / preview
+        - Local
+    validations:
+      required: true
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Prints, logs ou mensagens de erro
+      render: shell
