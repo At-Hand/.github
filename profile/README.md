@@ -40,6 +40,6 @@ A **at Hand** é uma empresa brasileira de tecnologia corporativa. Ajudamos empr
 
 ### Contato
 
-Quer levar a at Hand para a sua empresa? Fale com a gente pelos nossos canais oficiais.
+Quer levar a at Hand para a sua empresa? Acesse [athand.inf.br](https://www.athand.inf.br).
 
 <sub>Nossos repositórios de produto são privados. Para reportar uma vulnerabilidade, veja a nossa <a href="https://github.com/At-Hand/.github/blob/main/SECURITY.md">política de segurança</a>.</sub>
