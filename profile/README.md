@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./at-hand-logo-dark.png" />
-    <img src="./at-hand-logo-light.png" alt="at Hand — Tecnologia Corporativa" width="420" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png" />
+    <img src="./assets/logo-light.png" alt="at Hand — Tecnologia Corporativa" width="420" />
   </picture>
 </p>
 
