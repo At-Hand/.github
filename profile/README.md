@@ -25,7 +25,7 @@ A **at Hand** é uma empresa brasileira de tecnologia corporativa. Ajudamos empr
 
 | Solução | Para quê |
 |---|---|
-| **Assessment** | Diagnóstico de maturidade com questionários, relatórios e PDF timbrado |
+| **FormsAtHand** | Formulários de assessment com diagnóstico de maturidade, relatórios e PDF timbrado |
 | **Discovery IA (Nexus)** | Encontra o fluxo de trabalho em que a IA gera mais retorno |
 | **Solomon IA** | Assistente corporativo de IA generativa, com base de conhecimento da empresa |
 | **CRM at Hand** | Funil de vendas, contatos, tarefas e relatórios comerciais |
